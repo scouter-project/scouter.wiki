@@ -1,5 +1,5 @@
 # How To Install
-Scouter do not require any external module except java.
+Scouter do not require any external something except java.
 ## Server
 ### Prerequisite
 * JDK 1.6+
