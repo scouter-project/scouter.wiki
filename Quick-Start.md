@@ -70,7 +70,30 @@ For more options, refer Options page(Coming soon).
 4. ${TOMCAT_DIR}/bin/startup.sh
 5. Done - You can see Scouter logo in catalina log.
 
+### Network Port
+These ports can be changed in configuration file.
+* TCP Agent Port : Available port from 6600 by increment
 
+### Configuration
+
+#### Configuration file
+You can configure agent options by modifying `${appropriate_directory}/scouter.conf`
+>If no options, all default value will be apply.
+
+##### Example
+*${appropriate_directory}/scouter.conf*
+```
+# Scouter Server IP Address (Default : 127.0.0.1)
+server_addr=175.84.2.8
+
+# Scouter Server UDP Port (Default : 6100)
+server_port=6100
+
+# XLog Ignore Time(Default : 0, Unit : ms)
+xlog_time_limit=1000
+```
+For more options, refer Options page(Coming soon).
+***
 
 ## Client
 ### Prerequisite
