@@ -113,9 +113,9 @@ For more options, refer Options page(Coming soon).
 5. Fill the authentication info and press OK button(If server is running)
 6. The real-time chart will be shown.
 
-**Authentication info example**
+**Example authentication info**
 ```
-Server Address : 175.84.2.8:7000
+Server Address : 127.0.0.1:6200
 ID : admin
 password : admin
 ```
