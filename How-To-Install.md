@@ -26,9 +26,6 @@ Scouter do not require any external something except java.
  Open Source Performance Monitoring
 
 System JRE version : 1.7.0_51
-This product includes GeoLite data created by MaxMind, available from
-http://www.maxmind.com
-download:  http://geolite.maxmind.com/download/geoip/database/GeoLiteCity.dat.gz
 ```
 ### Network Port
 These ports can be changed in configuration file.
