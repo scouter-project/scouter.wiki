@@ -1,4 +1,4 @@
-Scouter do not require any external something except java.
+Scouter do not require any installation except java.
 
 ***
 
