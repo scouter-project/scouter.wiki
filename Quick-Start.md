@@ -63,14 +63,18 @@ For more options, refer Options page(Coming soon).
 ### Start Tomcat with Scouter agent
 1. Download scouter-yyyyMMdd.tar.gz - [Release Page](https://github.com/scouter-project/scouter/releases)
 2. Extract /agent/scouter.agent.jar file to appropriate directory
-3. Append Tomcat java options in `${TOMCAT_DIR}/bin/catalina.sh or startup.sh`
+3. Append Tomcat java options. Refer [Java Options]("#Java-Options)
+
+4. ${TOMCAT_DIR}/bin/startup.sh
+5. Done - You can see Scouter logo in catalina log.
+
+### Java Options
+Append below options in *${TOMCAT_DIR}/bin/catalina.sh or startup.sh*
 ```
 JAVA_OPTS=" ${JAVA_OPTS} -javaagent:${appropriate_directory}/scouter.agent.jar"
 JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.config=${appropriate_directory}/scouter.conf"
 JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.name=${define_instance_name}"
 ```
-4. ${TOMCAT_DIR}/bin/startup.sh
-5. Done - You can see Scouter logo in catalina log.
 
 ### Network Port
 These ports can be changed in configuration file.
