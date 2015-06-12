@@ -34,7 +34,7 @@ These ports can be changed in configuration file.
 
 #### Configuration file
 You can configure server options by Adding or modifying(if exist) `server/conf/scouter.conf`
->If no options, all default value will be apply.
+>If no options, all default value will be applied.
 
 ##### Example
 *conf/scouter.conf*
@@ -84,7 +84,7 @@ These ports can be changed in configuration file.
 
 #### Configuration file
 You can configure agent options by modifying `${appropriate_directory}/scouter.conf`
->If no options, all default value will be apply.
+>If no options, all default value will be applied.
 
 ##### Example
 *${appropriate_directory}/scouter.conf*
