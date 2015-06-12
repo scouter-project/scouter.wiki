@@ -63,7 +63,7 @@ For more options, refer Options page(Coming soon).
 ### Start Tomcat with Scouter agent
 1. Download scouter-yyyyMMdd.tar.gz - [Release Page](https://github.com/scouter-project/scouter/releases)
 2. Extract /agent/scouter.agent.jar file to appropriate directory
-3. Append Tomcat java options. Refer [Java Options]("Quick-Start#java-options)
+3. Append Tomcat java options. Refer [Java Options](Quick-Start#java-options)
 
 4. ${TOMCAT_DIR}/bin/startup.sh
 5. Done - You can see Scouter logo in catalina log.
