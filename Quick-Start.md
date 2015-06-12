@@ -3,7 +3,7 @@ Scouter do not require any external something except java.
 ***
 
 
-## Server
+## 1. Server
 
 ### Prerequisite
 * JDK 1.6+
@@ -55,7 +55,7 @@ For more options, refer Options page(Coming soon).
 ***
 
 
-## Tomcat Agent
+## 2. Tomcat Agent
 ### Prerequisite
 * JDK 1.5+(Required), 1.6+(Recommended)
 * Tomcat 6 or 7
@@ -101,7 +101,7 @@ xlog_time_limit=1000
 For more options, refer Options page(Coming soon).
 ***
 
-## Client
+## 3. Client
 ### Prerequisite
 * JRE 1.6+
 
