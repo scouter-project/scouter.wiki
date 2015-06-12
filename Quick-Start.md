@@ -64,9 +64,11 @@ For more options, refer Options page(Coming soon).
 1. Download scouter-yyyyMMdd.tar.gz - [Release Page](https://github.com/scouter-project/scouter/releases)
 2. Extract /agent/scouter.agent.jar file to appropriate directory
 3. Append Tomcat java options in `${TOMCAT_DIR}/bin/catalina.sh or startup.sh`
- * JAVA_OPTS=" ${JAVA_OPTS} -javaagent:${appropriate_directory}/scouter.agent.jar"
- * JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.config=${appropriate_directory}/scouter.conf"
- * JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.name=${define_instance_name}"
+```
+JAVA_OPTS=" ${JAVA_OPTS} -javaagent:${appropriate_directory}/scouter.agent.jar"
+JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.config=${appropriate_directory}/scouter.conf"
+JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.name=${define_instance_name}"
+```
 4. ${TOMCAT_DIR}/bin/startup.sh
 5. Done - You can see Scouter logo in catalina log.
 
@@ -87,7 +89,7 @@ You can configure agent options by modifying `${appropriate_directory}/scouter.c
 server_addr=175.84.2.8
 
 # Scouter Server UDP Port (Default : 6100)
-server_port=6100
+server_port=7000
 
 # XLog Ignore Time(Default : 0, Unit : ms)
 xlog_time_limit=1000
