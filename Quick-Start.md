@@ -100,4 +100,18 @@ For more options, refer Options page(Coming soon).
 ## Client
 ### Prerequisite
 * JRE 1.6+
-* Windows(32/64bit), Linux(64bit) or MacOSX(64bit)
+
+### Start Client
+1. Download suitable one of `scouter.client.product` - [Release Page](https://github.com/scouter-project/scouter/releases)
+2. Extract all files to new directory
+3. Execute scouter.exe(windows), scouter.app(osx) or scouter(linux)
+4. You will see a dialog
+5. Fill the authentication info and press OK button(If server is running)
+6. The real-time chart will be shown.
+
+**Authentication info example**
+```
+Server Address : 175.84.2.8:7000
+ID : admin
+password : admin
+```
