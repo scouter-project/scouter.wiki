@@ -10,7 +10,7 @@ Scouter do not require any external something except java.
 * JDK 1.6+
 
 ### Start Server
-1. Download scouter-yyyyMMdd.tar.gz
+1. Download scouter-yyyyMMdd.tar.gz - [Release Page](https://github.com/scouter-project/scouter/releases)
 2. Extract /server directory to appropriate directory
 3. Execute `startup.sh`(You can modify JVM Options in this file)
 4. Done
@@ -30,7 +30,33 @@ This product includes GeoLite data created by MaxMind, available from
 http://www.maxmind.com
 download:  http://geolite.maxmind.com/download/geoip/database/GeoLiteCity.dat.gz
 ```
+### Network Port
+These ports can be changed in configuration file.
+* UDP Receive Port : 6100
+* TCP Service Port : 6200
 
+### Configuration
+
+#### Configuration file
+You can configure server options by Adding or modifying(if exist) `server/conf/scouter.conf`
+>If no options, all default value will be apply.
+
+##### Example
+*scouter.conf*
+```
+# Service Port(Default : 6200)
+service_port=7100
+
+# UDP Receive Port(Default : 6100)
+dataudp_port=7000
+
+# DB directory(Default : ./database)
+scouter_db=./my_db
+
+# Log directory(Default : ./logs)
+scouter_db=./my_log
+```
+For more options, refer Options page(Coming soon).
 ***
 
 
