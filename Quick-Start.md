@@ -15,7 +15,6 @@ Scouter do not require any external something except java.
 3. Execute `startup.sh`(You can modify JVM Options in this file)
 4. Done
 
-
 ```
   ____                  _
  / ___|  ___ ___  _   _| |_ ___ _ __
@@ -39,7 +38,7 @@ You can configure server options by Adding or modifying(if exist) `server/conf/s
 >If no options, all default value will be apply.
 
 ##### Example
-*scouter.conf*
+*conf/scouter.conf*
 ```
 # Service Port(Default : 6200)
 service_port=7100
@@ -61,6 +60,18 @@ For more options, refer Options page(Coming soon).
 ### Prerequisite
 * JDK 1.5+(Required), 1.6+(Recommended)
 * Tomcat 6 or 7
+
+### Start Tomcat with Scouter agent
+1. Download scouter-yyyyMMdd.tar.gz - [Release Page](https://github.com/scouter-project/scouter/releases)
+2. Extract /agent/scouter.agent.jar file to appropriate directory
+3. Append Tomcat java options in `${TOMCAT_DIR}/bin/catalina.sh or startup.sh`
+ * JAVA_OPTS=" ${JAVA_OPTS} -javaagent:${appropriate_directory}/scouter.agent.jar"
+ * JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.config=${appropriate_directory}/scouter.conf"
+ * JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.name=${define_instance_name}"
+4. ${TOMCAT_DIR}/bin/startup.sh
+5. Done - You can see Scouter logo in catalina log.
+
+
 
 ## Client
 ### Prerequisite
