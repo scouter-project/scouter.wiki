@@ -1,1 +1,1 @@
-Welcome to the scouter
+### [Quick Start](./Quick-Start)
