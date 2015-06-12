@@ -1,4 +1,3 @@
-# How To Install
 Scouter do not require any external something except java.
 
 ***
