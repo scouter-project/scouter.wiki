@@ -75,10 +75,6 @@ JAVA_OPTS=" ${JAVA_OPTS} -javaagent:${SCOUTER_AGENT_DIR}/scouter.agent.jar"
 JAVA_OPTS=" ${JAVA_OPTS} -Dscouter.config=${SCOUTER_AGENT_DIR}/scouter.conf"
 ```
 
-### Network Port
-These ports can be changed in configuration file.
-* TCP Agent Port : Available port from 6600 by increment
-
 ### Configuration
 
 #### Configuration file
