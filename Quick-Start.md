@@ -28,7 +28,7 @@ System JRE version : 1.7.0_51
 ### Network Port
 These ports can be changed in configuration file.
 * UDP Receive Port : 6100
-* TCP Service Port : 6200
+* TCP Service Port : 6100
 
 ### Configuration
 
@@ -91,8 +91,9 @@ You can configure agent options by modifying `${SCOUTER_AGENT_DIR}/scouter.conf`
 # Scouter Server IP Address (Default : 127.0.0.1)
 server_addr=127.0.0.1
 
-# Scouter Server UDP Port (Default : 6100)
-server_port=6100
+# Scouter Server Port (Default : 6100)
+server_udp_port=6100
+server_tcp_port=6100
 
 # Scouter Name(Default : tomcat1)
 scouter_name=tomcat1
@@ -114,7 +115,7 @@ For more options, refer Options page(Coming soon).
 
 **Example authentication info**
 ```
-Server Address : 127.0.0.1:6200
+Server Address : 127.0.0.1:6100
 ID : admin
 password : admin
 ```
