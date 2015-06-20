@@ -39,8 +39,8 @@ You can configure server options by Adding or modifying(if exist) `server/conf/s
 ##### Example
 *conf/scouter.conf*
 ```
-# Service Port(Default : 6200)
-service_port=6200
+# Agent Control and Service Port(Default : TCP 6100)
+tcp_port=6100
 
 # UDP Receive Port(Default : 6100)
 dataudp_port=6100
