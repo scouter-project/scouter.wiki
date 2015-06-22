@@ -60,7 +60,7 @@ ed in 94 ms
 위와 같은 메세지를 볼 수 있다. 
 
 브라우저를 이용해서 http://127.0.0.1:8080 에 접속해서 화면이 출력되면 톰켓 설치가 완료 된것이다.
-
+![Tomcat](https://github.com/scouter-project/scouter/blob/master/images/getting_started_tomcat.png)
 
 ## Scouter 설치하기
 톰켓 모니터링을 위해 스카우터는 3가지 컴포넌트를 설치해야한다. 
@@ -142,6 +142,8 @@ Server Address : 127.0.0.1:6100
 ID : admin
 Password : admin
 ```
+
+![Scouter](https://github.com/scouter-project/scouter/blob/master/images/getting_started_scouter.png)
 
 ## 마무리
 이제 브라우저를 통해 톰켓에 어떤 서비스를 요청하면 화면에 그 결과가 Dot로 출력 되는 것을 볼 수 있다.
