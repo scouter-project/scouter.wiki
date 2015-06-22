@@ -6,7 +6,9 @@ Scouter는 에이전트, 서버, 클라이언트 구조를 가지고 있다.
 서버는 데이터를 재 가공하고 저장하며, 클라이언트의 요청에 응답한다.
 클라이언트는 서버로 부터 성능데이터를 조회하여 화면에 차트를 포함한 다양한 방법으로 보여준다.
 
-Agent ——-> Server ——-> Client
+Agent[Linux]   ----\
+Agent[Tomcat]  ------>  Server ——-> Client
+Agent[MariaDB] ----/ 
 
 Agent는 다시 Linux용 Agent와 Tomcat용 그리고 MariaDB용 에이전트로 구분할 수 있다. 앞으로 더많은 오픈소스가 포함될 예정이다.
 
