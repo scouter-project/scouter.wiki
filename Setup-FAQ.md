@@ -74,5 +74,32 @@ scouter.name=MyTomcatInstName
 라고 설정할 수 있다. 위 방법중에 한가지만 사용하면 된다.
 그러면 클라이언트 화면에서 여러개의 톰켓 인스턴스를 확인할 수있다.
 
+## Tomcat이 설치된 서버의 Cpu, Mem모니터링 하고 싶을때
+java7이상의 버전에서는 Java에는Cpu,  Mem등의 사용량을 확인할 수있는 API가 있다 따라서 서버에 대한 물리적인 자원현황을 모니터링 할 수 있는 기능이 scouter.agent.jar 에 포함되어있다.
+
+Agent의 옵션(scouter.conf) 파일에 다음과 같이 추가한다.
+```
+enable_host_agent=true
+```
+
+## Tomcat이 설치되지 않은 서버의 Cpu, Mem모니터링 하고 싶을때
+DB서버라든지 혹은 Non-Java S/W가 수행되는 리눅스 환경에서 서버의 자원을 모니터링 하기 위해서는 전용 에이전트를 설치해야한다. 
+현재는 Linux 64bit용 에이전트만 제공되고 있지만 조만간 각 OS를 위한 Host 에이전트들이 추가될 것이다.
+
+### 다운로드
+현재는 linux 64환경을 위해서만 빌드되었다.
+
+```
+hostperf(https://github.com/scouter-project/scouter/releases/download/v0.1.0/hostperf.linux64)
+```
+
+### 실행방법
+```
+hostperf.linux64 [--host host] [--port port] [--debug] [--help]
+    --host    host : hostname or ip (127.0.0.1)
+    --port    port : port (6100)
+    --debug        : debug
+    --help         : help
+```
 
 
