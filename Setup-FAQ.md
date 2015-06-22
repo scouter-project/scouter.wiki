@@ -89,9 +89,8 @@ DB서버라든지 혹은 Non-Java S/W가 수행되는 리눅스 환경에서 서
 ### 다운로드
 현재는 linux 64환경을 위해서만 빌드되었다.
 
-```
-hostperf(https://github.com/scouter-project/scouter/releases/download/v0.1.0/hostperf.linux64)
-```
+hostperf (https://github.com/scouter-project/scouter/releases/download/v0.1.0/hostperf.linux64)
+
 
 ### 실행방법
 ```
