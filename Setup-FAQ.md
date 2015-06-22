@@ -95,6 +95,7 @@ hostperf (https://github.com/scouter-project/scouter/releases/download/v0.1.0/ho
 
 
 ### 실행방법
+Scouter server의 주소들 지정하고 실행한다. 
 ```
 hostperf.linux64 [--host host] [--port port] [--debug] [--help]
     --host    host : hostname or ip (127.0.0.1)
