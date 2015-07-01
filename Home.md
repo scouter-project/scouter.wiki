@@ -1,4 +1,5 @@
 ### [Getting Started](./Getting-Started)
 ### [Setup FAQ](./Setup-FAQ)
 ### [Counting Concurrent User](./Counting-Concurrent-User)
+### [Reading XLog](./Reading-XLog) 
 ### [Setup](./Setup)
