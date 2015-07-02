@@ -2,4 +2,5 @@
 ### [Setup FAQ](./Setup-FAQ)
 ### [Counting Concurrent User](./Counting-Concurrent-User)
 ### [Reading XLog](./Reading-XLog) 
+### [How to build](./How-To-Build)
 ### [Setup](./Setup)
