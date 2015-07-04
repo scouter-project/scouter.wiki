@@ -79,6 +79,7 @@ C:\Tomcat7\bin\scouter.bat
 
 파일 내용은 아래와 같다.
 ```
+set JAVA_HOME=c:\java7
 set JAVA_OPTS=-javaagent:c:\scouter\agent\scouter.agent.jar
 startup.bat
 ```
