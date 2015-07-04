@@ -14,13 +14,13 @@
   http://hsqldb.org/doc/guide/dbproperties-chapt.html
 
   ${TOMCAT_HOME}/conf/web.xml
-
-       <Resource name="jdbc/hsql" auth="Container" type="javax.sql.DataSource"
-                maxActive="100" maxIdle="100" maxWait="10000"
-                username="SA" password=""     
-                driverClassName="org.hsqldb.jdbc.JDBCDriver"
-                url="jdbc:hsqldb:hsql://127.0.0.1/xdb"/>
-
+```
+<Resource name="jdbc/hsql" auth="Container" type="javax.sql.DataSource"
+    maxActive="100" maxIdle="100" maxWait="10000"
+    username="SA" password=""    
+    driverClassName="org.hsqldb.jdbc.JDBCDriver"
+    url="jdbc:hsqldb:hsql://127.0.0.1/xdb"/>
+```
 
 ### execute
 1. [create.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/create.jsp)
