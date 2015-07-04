@@ -53,20 +53,18 @@ C:\scouter\eclipse
     import all project from c:\scouter\scouter-master
 
 ## execute client
-1. open project
-   
-   scouter.client.product
-   
-2. open product    
+1. open product
+  
+   scouter.client.product/scouter.client.product
 
-   "scouter.client.product"
    click "Launch an Eclipse application"
 
+if error below:
 ```
   Error occurred during initialization of VM
   Could not reserve enough space for object heap
 ```
-
+then change Launch options
 ```
 -Xms256m
 -Xmx512m
