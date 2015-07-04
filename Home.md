@@ -5,7 +5,7 @@
 - [Setup FAQ](./Setup-FAQ)
 
 ### Build Scouter
-- [Build Scouter](./Build-Scouter)
+- [Build Linux & OSX](./Build-Scouter)
 - [Build Window](./Build-Scouter-Window)
 
 ### How to use
