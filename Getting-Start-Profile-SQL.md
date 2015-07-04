@@ -11,9 +11,11 @@
   C:\hsqldb\bin\runServer.bat --database.0 file:mydb --dbname.0 xdb
 
 ### 톰켓에 hsql jdbc 드라이버 설치 및 데이터소스 설정
-  http://hsqldb.org/doc/guide/dbproperties-chapt.html
+  http://hsqldb.org/doc/guide/
 
-  ${TOMCAT_HOME}/conf/web.xml
+  ${HSQL_HOME}/lib/hsql.jar 를 ${TOMCAT_HOME}/lib/.로 복사 
+
+  ${TOMCAT_HOME}/conf/web.xml 에 데이타소스 설정
 ```
 <Resource name="jdbc/hsql" auth="Container" type="javax.sql.DataSource"
     maxActive="100" maxIdle="100" maxWait="10000"
