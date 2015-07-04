@@ -5,8 +5,8 @@
 - [Setup FAQ](./Setup-FAQ)
 
 ### Build Scouter
-- [Build Linux & OSX](./Build-Scouter)
-- [Build Window](./Build-Scouter-Window)
+- [Build on Linux & OSX](./Build-Scouter)
+- [Build on Window](./Build-Scouter-Window)
 
 ### How to use
 - [Counting Concurrent User](./Counting-Concurrent-User)
