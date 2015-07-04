@@ -8,7 +8,7 @@
   http://hsqldb.org/
 
 ### 압축을 풀고 서버 모드로 실행
-  C:\scouter\hsqldb-2.3.3\hsqldb\bin\runServer.bat --database.0 file:mydb --dbname.0 xdb
+  C:\hsqldb\bin\runServer.bat --database.0 file:mydb --dbname.0 xdb
 
 ### 톰켓에 hsql jdbc 드라이버 설치 및 데이터소스 설정
   http://hsqldb.org/doc/guide/dbproperties-chapt.html
