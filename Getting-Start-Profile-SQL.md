@@ -1,0 +1,1 @@
+시작하기 전에 [Getting Started](./Getting-Started)를 전제로 설명한다.
