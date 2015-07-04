@@ -28,3 +28,5 @@
 1. [create.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/create.jsp)
 2. [sql.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/sql.jsp)
  
+![Profile](https://github.com/scouter-project/scouter/blob/master/misc/images/test-xlog-profile.png)
+ 
