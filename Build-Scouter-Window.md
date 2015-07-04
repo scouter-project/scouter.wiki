@@ -34,10 +34,43 @@ C:\scouter\eclipse
 ## start eclipse 
   workspace : C:\scouter\workspace
 
-## GET plugin setup
+## setup GEF plugins
 
-1. click : Help/Install New software  
-2. set update site
+1. select 
+   Help/Install New software  
+2. set update site 
    http://download.eclipse.org/tools/gef/updates-pre-3_8/releases/
-3. click GEF 3.7.2
+3. install GEF 3.7.2
+
+## make sure JDK 7
+1. open  Window/Preferences 
+2. check Java/Installed JRES
+   c:\scouter\java7    
    
+## import project
+1. open JavaEE Perspective
+2. import java project 
+    import all project from c:\scouter\scouter-master
+
+## execute client
+1. open project
+   
+   scouter.client.product
+   
+2. open product    
+
+   "scouter.client.product"
+   click "Launch an Eclipse application"
+
+```
+  Error occurred during initialization of VM
+  Could not reserve enough space for object heap
+```
+
+```
+-Xms256m
+-Xmx512m
+-XX:+UseParallelGC
+-XX:PermSize=64M
+-XX:MaxPermSize=256M       
+`` 
