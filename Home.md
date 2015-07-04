@@ -1,4 +1,6 @@
-### [Getting Started](./Getting-Started)
+### Getting Started
+- [Getting Started](./Getting-Started)
+- [Getting Start Profile SQL](./Getting-Start-Profile-SQL) 
 
 ### Setup
 - [Setup](./Setup)
