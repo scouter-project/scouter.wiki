@@ -51,7 +51,7 @@ C:\scouter\eclipse
 2. import java project 
     import all project from c:\scouter\scouter-master
 
-### 7.Execute client
+### 7. Execute client
 1. open product
   
    scouter.client.product/scouter.client.product
