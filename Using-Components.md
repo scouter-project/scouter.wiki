@@ -5,29 +5,29 @@ Scouter includes :
  
   Copyright (c) 2000-2011 INRIA, France Telecom
 
-### libraries from Scala
+### Scala libraries
 * scala-compiler.jar
 * scala-library.jar
 * scala-reflect.jar
 
-### Scouter includes libraries  from Apache HttpClient
+### Apache HttpClient
   https://hc.apache.org/  
 
-### classes from HyperLogLog
+### HyperLogLog of Clearspring
   HyperLogLog is licensed under the Apache License, Version 2.0 
   
   https://github.com/addthis/stream-lib/
   
   Copyright (C) 2012 Clearspring Technologies, Inc.
 
-### libraries  JSqlParser
+### JSqlParser libraries
   JSqlParser is licensed under the LGPL V2.1.
  
   https://github.com/JSQLParser/JSqlParser
 
 
-### GeoLite library created by MaxMind, available from
-  http://www.maxmind.com
+### GeoLite library created by MaxMind
+   http://www.maxmind.com
   
   Copyright (C) 2003 MaxMind LLC.  All Rights Reserved.
   
@@ -40,5 +40,5 @@ Scouter includes :
   
    The GeoLite databases are distributed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. 
 
-### icons from : 
+### famfamfam icons 
    http://www.famfamfam.com/lab/icons/silk/
