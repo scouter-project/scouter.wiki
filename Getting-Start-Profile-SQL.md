@@ -8,7 +8,7 @@
   http://hsqldb.org/
 
 ### 압축을 풀고 서버 모드로 실행
-  C:\scouter\hsqldb-2.3.3\hsqldb\bin\runServer.bat
+  C:\scouter\hsqldb-2.3.3\hsqldb\bin\runServer.bat --database.0 file:mydb --dbname.0 xdb
 
 ### 톰켓에 hsql jdbc 드라이버 설치 및 데이터소스 설정
   http://hsqldb.org/doc/guide/dbproperties-chapt.html
@@ -19,7 +19,10 @@
                 maxActive="100" maxIdle="100" maxWait="10000"
                 username="SA" password=""     
                 driverClassName="org.hsqldb.jdbc.JDBCDriver"
-                url="jdbc:hsqldb:hsql://127.0.0.1/scouter"/>
+                url="jdbc:hsqldb:hsql://127.0.0.1/xdb"/>
 
 
+### execute
+1. create.jsp
+2. sql.jsp
  
