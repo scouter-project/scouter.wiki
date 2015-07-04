@@ -17,7 +17,7 @@
 
    export ANT_HOME=/app/scouter-master/apache-ant-1.9.5
 
-### Make executable
+### Package Build
 cd c:\app\scouter-master\.
 
 ..\apache-ant-1.9.6\bin\ant -Dfile.encoding=UTF8 -buildfile ./scouter.deploy/build.xml
