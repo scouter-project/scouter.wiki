@@ -1,10 +1,12 @@
 ### [Getting Started](./Getting-Started)
-### [Setup FAQ](./Setup-FAQ)
-### [Counting Concurrent User](./Counting-Concurrent-User)
-### [Reading XLog](./Reading-XLog) 
+### Set up
+- [Setup](./Setup)
+- [Setup FAQ](./Setup-FAQ)
 ### Build Scouter
 - [Build Scouter](./Build-Scouter)
 - [Build Window](./Build-Scouter-Window)
 
-### [Counting Visit Users](./Counting-Visit-Users)
-### [Setup](./Setup)
+### How to use
+- [Counting Concurrent User](./Counting-Concurrent-User)
+- [Reading XLog](./Reading-XLog) 
+- [Counting Visit Users](./Counting-Visit-Users)
