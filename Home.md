@@ -1,7 +1,9 @@
 ### [Getting Started](./Getting-Started)
+
 ### Set up
 - [Setup](./Setup)
 - [Setup FAQ](./Setup-FAQ)
+
 ### Build Scouter
 - [Build Scouter](./Build-Scouter)
 - [Build Window](./Build-Scouter-Window)
