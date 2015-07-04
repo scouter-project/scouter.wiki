@@ -4,10 +4,10 @@
   Extract the zip file to any directory(ex /app/scouter-master)
 
 ## Build Agent & Server
-### Setup JDK1.7
+### 1.Setup JDK1.7
    http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html
 
-### Setup  Ant
+### 2.Setup  Ant
 1. download ant package
 
    http://ant.apache.org
@@ -18,7 +18,7 @@
 
    export ANT_HOME=/app/scouter-master/apache-ant-1.9.5
 
-### Package Build
+### 3.Package Build
 cd c:\app\scouter-master\.
 
 ..\apache-ant-1.9.6\bin\ant -Dfile.encoding=UTF8 -buildfile ./scouter.deploy/build.xml
@@ -26,16 +26,16 @@ cd c:\app\scouter-master\.
 
 ## Client Compile & Execute
 
-### Eclipse Indigo setup
+### 1.Eclipse Indigo setup
 https://eclipse.org/downloads/packages/release/indigo/sr2
 
-### extrace to
+### 2.Extrace to
 C:\scouter\eclipse
 
-### start eclipse 
+### 3.Start eclipse 
   workspace : C:\scouter\workspace
 
-### setup GEF plugins
+### 4.Setup GEF plugins
 
 1. select 
    Help/Install New software  
@@ -43,17 +43,17 @@ C:\scouter\eclipse
    http://download.eclipse.org/tools/gef/updates-pre-3_8/releases/
 3. install GEF 3.7.2
 
-### make sure JDK 7
+### 5.Make sure JDK 7
 1. open  Window/Preferences 
 2. check Java/Installed JRES
    c:\scouter\java7    
    
-### import project
+### 6.Import project
 1. open JavaEE Perspective
 2. import java project 
     import all project from c:\scouter\scouter-master
 
-### Execute client
+### 7.Execute client
 1. open product
   
    scouter.client.product/scouter.client.product
