@@ -1,6 +1,6 @@
 ### [Getting Started](./Getting-Started)
 
-### Set up
+### Setup
 - [Setup](./Setup)
 - [Setup FAQ](./Setup-FAQ)
 
