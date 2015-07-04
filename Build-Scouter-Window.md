@@ -21,3 +21,23 @@
 cd c:\app\scouter-master\.
 
 ..\apache-ant-1.9.6\bin\ant -Dfile.encoding=UTF8 -buildfile ./scouter.deploy/build.xml
+
+
+### Client
+
+## Eclipse Indigo setup
+https://eclipse.org/downloads/packages/release/indigo/sr2
+
+## extrace to
+C:\scouter\eclipse
+
+## start eclipse 
+  workspace : C:\scouter\workspace
+
+## GET plugin setup
+
+1. click : Help/Install New software  
+2. set update site
+   http://download.eclipse.org/tools/gef/updates-pre-3_8/releases/
+3. click GEF 3.7.2
+   
