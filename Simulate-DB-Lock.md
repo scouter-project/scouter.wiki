@@ -10,9 +10,7 @@
 6. Tomcat환경구성
    - DataSource설정 ([Getting Start Profile SQL](./Getting-Start-Profile-SQL) 참고)
    - Sample jsp설치
-   [create.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/create.jsp)  
-   [sql.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/sql.jsp) 
-   [lock.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/lock.jsp)
+   [create.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/create.jsp) [sql.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/sql.jsp) [lock.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/lock.jsp)
    
    3개의 파일을  ${TOMCAT_HOME}/webapps/ROOT/.로 복사한다.
 
