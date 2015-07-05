@@ -1,7 +1,8 @@
 ### Getting Started
 - [Getting Started](./Getting-Started)
 - [Getting Start Profile SQL](./Getting-Start-Profile-SQL) 
-- [Service Monitoring CASE#1 Log On/Off](./XLog-Case1-Log-On-Off) 
+- [Service Monitoring CASE#1 Log On/Off](./XLog-Case1-Log-On-Off)
+
 ### Setup
 - [Setup](./Setup)
 - [Setup FAQ](./Setup-FAQ)
