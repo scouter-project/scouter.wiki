@@ -61,9 +61,9 @@ lock.jsp를 호출하여 락을 유발시킬수 있다. 파라미터 "t"값을 �
 위 화면에서 어느 구간에서 지연이 발생하고 있는지 분석하기위해서는 
 두가지 방법을 활용한다. 왼쪽 하단의 액티브서비스 리스트를 더블클릭해서 조회하면 진행중인 서비스 리스트를 볼수 있고 상세 정보를 조회할수 있다. 아래화면에서 두데이터 모두 많은 서비스들이 update SQL을 수행하고 있음을 알 수 있다.
 
-![active list](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_active_list.png) 
+![active list](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_active_list.png= 300x) 
 
-![active detail](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_active_detail.png)
+![active detail](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_active_detail.png= 300x)
 
 만약 서비스가 종료되면 XLog화면에서 프로파일을 조회함으로 문제를 분석할 수있다. 
 ![profile](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_profile.png)
