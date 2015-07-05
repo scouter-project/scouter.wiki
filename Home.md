@@ -1,6 +1,7 @@
 ### Getting Started
 - [Getting Started](./Getting-Started)
 - [Getting Start Profile SQL](./Getting-Start-Profile-SQL) 
+- [Profile CASE#1 - log on/off](./CASE#1-LogOnOff) 
 
 ### Setup
 - [Setup](./Setup)
