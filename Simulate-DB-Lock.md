@@ -29,6 +29,23 @@ startup.bat
    - Scouter Client
 
 8. Scouter Client 모니터링
-9. JMeter실행(부하발생)
 
+### JMeter실행(부하발생)
+JMeter를 실행하고 앞에서 설치했던 sql.jsp롤 호출하여 부하를 발생하는 테스트를 수행한다.
+```
+죄측윈도우 >> Test Plan(우측마우스) >> Add >> Threads(Users) >> setUp Thread group
+```
+![Set Users](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/set_users.png)
+```
+setUp Thread group(우측마우스) >> Add >> Sampler >> HTTP Request
+```
+![HTTP Request](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/http_request.png)
+화면에서 다음값을 입력한다.
+
+* server ip : 127.0.0.1
+* port : 8080
+* Path : /sql.jsp
+
+실행버튼을 눌러 실행하면 다음과 같은 내용을 Scotuer클라이언트에서 볼 수 있다.
+![Scouter](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/scouter_client.png)
 ### Lock 유발시키기
