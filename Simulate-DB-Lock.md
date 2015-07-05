@@ -19,6 +19,7 @@
    - Tomcat
    - Scouter Server
    - Scouter Client
+
 8. Scouter Client 모니터링
 9. JMeter실행(부하발생)
 
