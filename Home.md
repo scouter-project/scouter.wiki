@@ -4,6 +4,7 @@
 - [Service Monitoring CASE#1 Log On/Off](./XLog-Case1-Log-On-Off)
 - [Service Monitoring CASE#2 Understand Waterfall](./XLog-Case2-Undestand-Waterfall)
 - [Service Monitoring CASE#3 Understand Horizontal Line](./XLog-Case3-Undestand-Horizontal)
+- [Simulate DB Lock](./Simulate-DB-Lock) 
 
 ### Setup
 - [Setup](./Setup)
