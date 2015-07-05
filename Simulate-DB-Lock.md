@@ -48,4 +48,12 @@ setUp Thread group(우측마우스) >> Add >> Sampler >> HTTP Request
 
 실행버튼을 눌러 실행하면 다음과 같은 내용을 Scotuer클라이언트에서 볼 수 있다.
 ![Scouter](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/scouter_client.png)
+
 ### Lock 유발시키기
+lock.jsp를 호출하여 락을 유발시킬수 있다. 파라미터 "t"값을 통해 락 시간을 조절할 수 있다.
+
+![lock.jsp](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/lock.png)
+
+그러면 Scouter화면에서 XLog와 다른 차트를 통해 락이 발생하는 것을 볼 수 있다.
+
+![Scouter](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/scouter_lock.png)
