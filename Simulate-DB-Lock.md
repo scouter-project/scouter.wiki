@@ -20,11 +20,11 @@
      runServer.bat --database.0 file:mydb --dbname.0 xdb
 
    - Tomcat
-`
+```
 set JAVA_HOME=c:\java7
 set JAVA_OPTS=-javaagent:c:\scouter\agent\scouter.agent.jar
 startup.bat
-`
+```
    - Scouter Server
    - Scouter Client
 
