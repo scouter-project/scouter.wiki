@@ -16,9 +16,9 @@
 
 7. 모두 기동
    - HSQLDB
-
+```
      runServer.bat --database.0 file:mydb --dbname.0 xdb
-
+```
    - Tomcat
 ```
 set JAVA_HOME=c:\java7
