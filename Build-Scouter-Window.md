@@ -41,7 +41,7 @@ C:\scouter\eclipse
    http://download.eclipse.org/tools/gef/updates-pre-3_8/releases/
 3. install GEF 3.7.2
 
-### 5. Make sure JDK 7
+### 5. Make sure JDK 7 in eclipse
 1. open  Window/Preferences 
 2. check Java/Installed JRES
    c:\scouter\java7    
@@ -51,7 +51,7 @@ C:\scouter\eclipse
 2. import java project 
     import all project from c:\scouter\scouter-master
 
-### 7. Execute client
+### 7. Execute Client
 1. open product
   
    scouter.client.product/scouter.client.product
