@@ -49,6 +49,8 @@ setUp Thread group(우측마우스) >> Add >> Sampler >> HTTP Request
 실행버튼을 눌러 실행하면 다음과 같은 내용을 Scotuer클라이언트에서 볼 수 있다.
 ![Scouter](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/scouter_client.png)
 
+> 추가플러그인 설치 : http://jmeter-plugins.org
+
 ### Lock 유발시키기
 lock.jsp를 호출하여 락을 유발시킬수 있다. 파라미터 "t"값을 통해 락 시간을 조절할 수 있다.
 
