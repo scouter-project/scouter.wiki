@@ -34,10 +34,15 @@
 예를 들어 ipaddr/192.168.10.10 이 테그를 가진 트랜잭션이 금일 몇개나 발생했는지 파악해 본다. 또는 userAgent/Java/1.7.0_55 이런 테그를 가진 트랜잭션이 몇개나 발생했는지 하루 추의를 분석한다. 
 이렇게 분석해 보면 공통점을 발견하거나 공통점이 없다는 확신을 할 수 있게 된다. 
 
+전체 건수를 보여준다.
 ![TagCounting #1](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_1.png)
 
+차트에서 왼쪽마우스로 드레그하면 해당 구간의시간을 상세히 볼수 있다.
+그리고 하나의 바를 더블클릭하면 아래에 세부 리스트를 볼수 있다.
 ![TagCounting #2](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_2.png)
 
+세부리스트에서 특정 열을 클릭하면 프로파일 정보를 볼수 있다.
 ![TagCounting #3](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_3.png)
 
+특정테그/값을 선택하여 수행현황을 조회할 수 있다.
 ![TagCounting #4](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_4.png)
