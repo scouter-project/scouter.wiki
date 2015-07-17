@@ -34,6 +34,10 @@
 예를 들어 ipaddr/192.168.10.10 이 테그를 가진 트랜잭션이 금일 몇개나 발생했는지 파악해 본다. 또는 userAgent/Java/1.7.0_55 이런 테그를 가진 트랜잭션이 몇개나 발생했는지 하루 추의를 분석한다. 
 이렇게 분석해 보면 공통점을 발견하거나 공통점이 없다는 확신을 할 수 있게 된다. 
 
-![TagCounting #1](https://github.com/scouter-project/scouter/blob/master/misc/tagcnt/tagcnt_1.png)
-![TagCounting #2](https://github.com/scouter-project/scouter/blob/master/misc/tagcnt/tagcnt_2.png)
-![TagCounting #3](https://github.com/scouter-project/scouter/blob/master/misc/tagcnt/tagcnt_3.png)
+![TagCounting #1](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_1.png)
+
+![TagCounting #2](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_2.png)
+
+![TagCounting #3](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_3.png)
+
+![TagCounting #4](https://github.com/scouter-project/scouter/blob/dev/misc/tagcnt/tagcnt_4.png)
