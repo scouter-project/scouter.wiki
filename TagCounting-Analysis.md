@@ -17,7 +17,7 @@
 ► elapsed = 14,763 ms
 ► service = /sql.jsp
 ► ipaddr = 192.168.10.10
-► visitor = 1710040431418101372
+► userid = 1710040431418101372
 ► cpu=1 ms
 ► bytes = 25032
 ► status = 0
