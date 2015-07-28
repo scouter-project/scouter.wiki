@@ -70,7 +70,7 @@ In this example, install all the components on a server
 ### Agent installed and running
 It downloads the agent component. 
 
-https://github.com/scouter-project/scouter/releases/download/v0.1.0/scouter.agent.tar.gz
+https://github.com/scouter-project/scouter/releases/download/v0.2.3/scouter.agent.tar.gz
 
 'c:\' If unzip the position, 'c:\scouter\agent\scouter.agent.jar' created a file named.
 
