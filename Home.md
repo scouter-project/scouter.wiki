@@ -5,6 +5,7 @@
 - [Service Monitoring CASE#2 Understand Waterfall](./XLog-Case2-Undestand-Waterfall)
 - [Service Monitoring CASE#3 Understand Horizontal Line](./XLog-Case3-Undestand-Horizontal)
 - [Simulate DB Lock](./Simulate-DB-Lock) 
+- [클라이언트 화면 조작하기](./How-To-Use-Client) 
 
 ### Setup
 - [Setup](./Setup)
