@@ -8,7 +8,7 @@ Connecttion Pool크기가 작아 부족한 경우 자주 발생하며        C
 setAutoCommit가 true로 setting되면 매 SQL만다 자동으로 Commit이 DB에 전달된다. 
 당연히 성능에 문제가 된다.
 
-### Too many commit
+### Too many commits
 "setAutoCommit"과 연관된 문제이기는 하지만 setAutoCommit이 False인 경우에서 개발자들이 명시적으로 빈번하게 
       커밋을 호출하는 경우가 있다(보통은 프레임웍에서 중간에 커밋하지 못하도록 막아준다.)
 
