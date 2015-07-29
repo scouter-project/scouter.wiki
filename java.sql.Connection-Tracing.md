@@ -2,23 +2,23 @@ JDBC Connection을 추적의 목적은 대표적인 Connection 관련 문제를 
 Connection Leak  Connection을 pool에 반환하지 않는 문제이다. Statement나 ResultSet을 close하지 않는 문제는 크게 문제 되지 않는다.(문제 될 경우도 있다.), JDBC드라이버가 어느정도 해결해 주고 있다.  하지만  Connection미반환 문제는 반드시 해결하는 문제이다.
 
 ### getConnection Delay
-      Connecttion Pool크기가 작아 부족한 경우 자주 발생하며        Connection을 새로 맺는 경우에도 발생한다.
+Connecttion Pool크기가 작아 부족한 경우 자주 발생하며        Connection을 새로 맺는 경우에도 발생한다.
 
 ### setAutoCommit True
-      setAutoCommit가 true로 setting되면 매 SQL만다 자동으로 Commit이 DB에 전달된다. 
-      당연히 성능에 문제가 된다.
+setAutoCommit가 true로 setting되면 매 SQL만다 자동으로 Commit이 DB에 전달된다. 
+당연히 성능에 문제가 된다.
 
 ### Too many commit
-      3번과 연관된 문제이기는 하지만 setAutoCommit이 False인 경우에서 개발자들이 명시적으로 빈번하게 
+"setAutoCommit"과 연관된 문제이기는 하지만 setAutoCommit이 False인 경우에서 개발자들이 명시적으로 빈번하게 
       커밋을 호출하는 경우가 있다(보통은 프레임웍에서 중간에 커밋하지 못하도록 막아준다.)
 
 ### Commit Delay
-       너무 많은 데이터를 입력하고 커밋하는 경우에 커밋지연이 발생하는데 
-       데이터베이스 쪽에서 상세하게 분석해야 한다.
+너무 많은 데이터를 입력하고 커밋하는 경우에 커밋지연이 발생하는데 
+데이터베이스 쪽에서 상세하게 분석해야 한다.
 
 ### Close Delay
-       보통 WAS환경에서는 Close가 호출된다. Connection이 Pool에 반환된다. 
-      Close에서 delay가 발생하면 Pool의 상태를 분석해야한다
+보통 WAS환경에서는 Close가 호출된다. Connection이 Pool에 반환된다. 
+Close에서 delay가 발생하면 Pool의 상태를 분석해야한다
 
 
 이러한 문제가 clear되었다고 확신한다면 Connection 추적을 off 한다.
