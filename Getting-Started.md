@@ -1,4 +1,4 @@
-Scouter is a tool to monitor the performance Tocmat, MariaDB, Linux host of the OSS.
+Scouter is a tool to monitor the performance Tomcat, MariaDB, Linux of the OSS.
 First, a description will be given to simple installation and basic usage for those who are new to Scouter.
 
 ## To set the monitoring target
