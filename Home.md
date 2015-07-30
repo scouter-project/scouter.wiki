@@ -27,4 +27,4 @@
 - [Console Mode Running](./Console-Mode-Running)
 - [TagCounting Analysis](./TagCounting-Analysis)
 - [NON-HTTP 서비스 추적하기](./NON-HTTP-Service-Trace) 
-- [java.sql.Connection을 추적하기](./java.sql.Connection-Tracing) 
+- [JDBC Connection을 추적하기](./JDBC-Connection-Trace) 
