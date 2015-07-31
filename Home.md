@@ -28,3 +28,4 @@
 - [TagCounting Analysis](./TagCounting-Analysis)
 - [NON-HTTP 서비스 추적하기](./NON-HTTP-Service-Trace) 
 - [JDBC Connection을 추적하기](./JDBC-Connection-Trace) : Connection 관련 성능 문제
+- [What’s special in SCOUTER?](./What-special-in-SCOUTER)
