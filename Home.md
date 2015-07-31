@@ -21,7 +21,7 @@
 - [Build on Window](./Build-Scouter-Window)
 
 ### How to use
-- [Counting Concurrent User](./Counting-Concurrent-User)
+- [Why Recent User](./Why-Recent-User)
 - [Reading XLog](./Reading-XLog) 
 - [Counting Visit Users](./Counting-Visit-Users)
 - [Console Mode Running](./Console-Mode-Running)
