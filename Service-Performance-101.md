@@ -1,4 +1,4 @@
-In the basic performance management is to understand the graph.
+In the beginning the performance management is to understand performance graphs.
 If you do not understand the meaning of the graph even though no matter how much data to collect you can not solve the problem.
 
 Below is a screen capture of the state monitored by the SCOUTER when increasing the performance test virtual users.
@@ -11,3 +11,4 @@ When the number of virtual users to infinitely increase then service throughput 
 
 This is no wonder, but in fact that is often ignored these principles.
 For example, testing is incorrect, the response time does not increase even though the number of users increase.
+
