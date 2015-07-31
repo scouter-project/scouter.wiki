@@ -26,7 +26,7 @@
 - [Counting Visit Users](./Counting-Visit-Users)
 - [Console Mode Running](./Console-Mode-Running)
 - [TagCounting Analysis](./TagCounting-Analysis)
-- [NON-HTTP 서비스 추적하기](./NON-HTTP-Service-Trace)[ko] 
-- [JDBC Connection을 추적하기](./JDBC-Connection-Trace) : Connection 관련 성능 문제 [ko]
-- [What’s special in SCOUTER?](./What-special-in-SCOUTER)[en]
-- [Service Performance 101](./Service-Performance-101)[en] 
+- [NON-HTTP 서비스 추적하기](./NON-HTTP-Service-Trace) 
+- [JDBC Connection을 추적하기](./JDBC-Connection-Trace) : Connection 관련 성능 문제 
+- [What’s special in SCOUTER?](./What-special-in-SCOUTER)
+- [Service Performance 101](./Service-Performance-101)
