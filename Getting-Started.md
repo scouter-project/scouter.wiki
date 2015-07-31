@@ -120,11 +120,7 @@ C:\scouter\server>java -Xmx512m -classpath ./boot.jar scouter.boot.Boot ./lib
  Open Source S/W Performance Monitoring
 
 System JRE version : 1.7.0_67
-This product includes GeoLite data created by MaxMind, available from
-http://www.maxmind.com
-download:  http://geolite.maxmind.com/download/geoip/database/GeoLiteCity.dat
 
-add configure:  geoip_data_city=<download path>/GeoLiteCity.dat
 ```
 
 As it can be seen above the running state.
