@@ -10,5 +10,8 @@ So, the relationship between them is important.
 When the number of virtual users to infinitely increase then service throughput is increased to saturation point. And also the response time of the service is increased, and CPU usage become 100%.
 
 This is no wonder, but in fact that is often ignored these principles.
-For example, testing is incorrect, the response time does not increase even though the number of users increase.
 
+For example, if the response is not slow down even though the number of users is increased then something is wrong. Do not forget the simple rules
+
+CPU usage never become over 100%. 
+No matter how many users, service TPS(transaction per second) is not increased over the max TPS without tuning activities. If the max TPS is not increased then the system is not tuned. Do not be fooled by response times
