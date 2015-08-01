@@ -1,4 +1,4 @@
-![Screen](https://github.com/scouter-project/scouter-help/blob/dev/misc/screen/scr001.png)
+![Screen](https://github.com/scouter-project/scouter-help/blob/master/misc/screen/scr001.png)
 
 * **(1)** Perspective를 관리한다. 이미 만들어진 화면 구성이 있다면 (+)를 클릭하여 추가할 수 있다.
 * **(2)** 현재의 Perspective(화면구성)이다. 화면에서 새로운 차트를 추가하고 재배치했다면 (2)에서 오른쪽 마우스를 눌러 다른 이름으로 저장할 수 있다. 이전 원래 구성(Service)은 (1)을 눌러서 다시 추가할 수있다.
