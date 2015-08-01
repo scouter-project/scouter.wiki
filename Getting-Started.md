@@ -61,7 +61,7 @@ Above, you can see the same message.
 
 When using a browser to access the 'http://127.0.0.1:8080' screen output will Tomcat installation is complete.
 
-![Tomcat](https://github.com/scouter-project/scouter/blob/master/misc/images/getting_started_tomcat.png)
+![Tomcat](https://github.com/scouter-project/scouter-help/blob/master/misc/images/getting_started_tomcat.png)
 
 ## Installing the Scouter
 For the Tomcat monitoring 'scout' is needed to install the three components
@@ -141,7 +141,7 @@ ID : admin
 Password : admin
 ```
 
-![Scouter](https://github.com/scouter-project/scouter/blob/master/misc/images/getting_started_scouter.png)
+![Scouter](https://github.com/scouter-project/scouter-help/blob/master/misc/images/getting_started_scouter.png)
 
 ## Finish
 Turning now to some service requests from a browser on Tomcat can be seen that the result is output to the display Dot.
