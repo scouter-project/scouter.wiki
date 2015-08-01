@@ -92,7 +92,7 @@ server_udp_port=6100
 server_tcp_port=6100
 
 # Scouter Name(Default : tomcat1)
-objname=tomcat1
+scouter_name=tomcat1
 ```
 For more options, refer Options page(Coming soon).
 ***
