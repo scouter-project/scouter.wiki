@@ -7,7 +7,7 @@
 
 
 ## Logging ON
-![Log On](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case1/log_on.png)
+![Log On](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case1/log_on.png)
 
 응답시간이 과도하게 늘어나는 느낌을 받게된다. 그런데 문제는 느린 트랜잭션의 프로파일 내용을 보아도 별다른 응답지연 포인트를 잡기 어려운 경우가 많다. 본 경우에는 로그를 찍음으로써 IO부담으로 응답지연이 발생한 것인데 일반적으로 로그는 트랜잭션의 특정지점이기 보다는 
 여러곳에서 사용된다 따라서 로그를 많이 남기는 서비스는 위쪽으로 늦어지고 로그를 적게 남기는 서비스는 응답이 아래로 나타난다(빠르다)
@@ -19,7 +19,7 @@
 항상 **주의할점은 XLog(응답분포)에서 점의 패턴이 어떤 모양을 형성하는 것은 뭔가 문제를 의심**해야한다.
 
 ## Logging OFF
-![Log Off](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case1/log_off.png)
+![Log Off](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case1/log_off.png)
 
 로그를 오프하고 화면처럼 응답패턴이 변하였다. 
 본 사례는 성능 테스트 중 URL 몇개만을 이용하여 부하테스트를 하기 때문에 응답 패턴이 정형화될 수 있다.(일반적으로 응답패턴이 정형화되는 것은 안 좋은 현상) 
