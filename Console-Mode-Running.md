@@ -10,7 +10,7 @@ Scouter는 특별한 환경(클라이언트를 사용할 수 없는 환경)을 �
 클라이언트가 서버에 접속할 수 없는 상황에서 유용하게 사용될 수 있다.
 
 서버를 실행할때 startcon.sh를 사용하면 다음과 같이 명령을 위한 프롬프트가 나타난다. 
-![Tomcat](https://github.com/scouter-project/scouter/blob/master/misc/images/scouter_console.png)  
+![Tomcat](https://github.com/scouter-project/scouter-help/blob/master/misc/images/scouter_console.png)  
 
 
 참고할 점은
