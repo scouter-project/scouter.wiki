@@ -115,9 +115,3 @@ Server Address : 127.0.0.1:6100
 ID : admin
 password : admin
 ```
-
-### User Guide
-Coming soon
-
-### Demo
-Coming soon
