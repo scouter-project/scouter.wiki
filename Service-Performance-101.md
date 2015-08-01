@@ -2,7 +2,7 @@ In the beginning the performance management is to understand performance graphs.
 If you do not understand the meaning of the graph even though no matter how much data to collect you can not solve the problem.
 
 Below is a screen capture of the state monitored by the SCOUTER when increasing the performance test virtual users.
-![Screen](https://github.com/scouter-project/scouter/blob/dev/misc/screen/loadtest.png)
+![Screen](https://github.com/scouter-project/scouter-help/blob/master/misc/screen/loadtest.png)
 
 Basically, users calls the services. The services are using the resources. 
 So, the relationship between them is important.
