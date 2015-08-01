@@ -7,7 +7,7 @@
 또는 테스트 할때 외부 연계를 시물레이션하기 위해 일정시간의 Sleep을 걸어두는 경우에도 
 라인이 형성된다.
 
-![Horizontal Line](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case3/horizontal.png)
+![Horizontal Line](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case3/horizontal.png)
 
 물로 어떤 경우에는 일정시간을 기다렸다 처리하도록 고의로 서비스 지연을 유도하는 경우도 있지만
 최근의 인터넷 서비 환경에서는 그렇게 처리하지 않는다. 과거에는 부족한 자원 때문에 서서히 처리하도록 프로그램했지만
