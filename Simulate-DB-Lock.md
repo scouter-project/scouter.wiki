@@ -66,7 +66,7 @@ lock.jsp를 호출하여 락을 유발시킬수 있다. 파라미터 "t"값을 �
 
 ![active list](https://github.com/scouter-project/scouter-help/blob/master/misc/jmeter/analyze_active_list.png) 
 
-![active detail](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_active_detail.png)
+![active detail](https://github.com/scouter-project/scouter-help/blob/master/misc/jmeter/analyze_active_detail.png)
 
 만약 서비스가 종료되면 XLog화면에서 프로파일을 조회함으로 문제를 분석할 수있다. 
-![profile](https://github.com/scouter-project/scouter/blob/master/misc/jmeter/analyze_profile.png)
+![profile](https://github.com/scouter-project/scouter-help/blob/master/misc/jmeter/analyze_profile.png)
