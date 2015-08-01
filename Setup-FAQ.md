@@ -93,12 +93,12 @@ hostperf (https://github.com/scouter-project/scouter/releases/download/v0.2.0/ho
 ### 실행방법
 Scouter server의 주소들 지정하고 실행한다. 
 ```
-hostperf.linux64 [--host host] [--port port] [--debug] [--help] [--objname objname]
+hostperf.linux64 [--host host] [--port port] [--debug] [--help] [--scouter_name objname]
     --host    host : hostname or ip (127.0.0.1)
     --port    port : port (6100)
     --debug        : debug
     --help         : help
-    --objname      : set objname, defalult: hostname
+    --scouter_name      : set objname, defalult: hostname
 ```
 
 
