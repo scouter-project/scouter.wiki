@@ -25,10 +25,10 @@
 ```
 
 ### execute
-1. [create.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/create.jsp)
-2. [sql.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/sql.jsp)
-2. [lock.jsp](https://github.com/scouter-project/scouter/blob/master/misc/test-jsp/lock.jsp)
+1. [create.jsp](https://github.com/scouter-project/scouter-help/blob/master/misc/test-jsp/create.jsp)
+2. [sql.jsp](https://github.com/scouter-project/scouter-help/blob/master/misc/test-jsp/sql.jsp)
+2. [lock.jsp](https://github.com/scouter-project/scouter-help/blob/master/misc/test-jsp/lock.jsp)
 
 sql.jsp를 실행하면 Scouter에서 아래와 같은 데이터를 조회할 수 있다. 
-![Profile](https://github.com/scouter-project/scouter/blob/master/misc/images/test_xlog_profile.png)
+![Profile](https://github.com/scouter-project/scouter-help/blob/master/misc/images/test_xlog_profile.png)
  
