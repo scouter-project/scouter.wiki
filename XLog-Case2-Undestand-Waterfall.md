@@ -6,11 +6,11 @@ XLog(응답 분포 차트)에서 어떤 패턴이 나타나는 것을 좋지 않
 동시에 종료되었다는것을 의미한다. 그런데 그런 현상이 심각하게 나타나면 
 본 예제에 같이  **폭포수처럼 혹은 분수 처럼** 점이 출력된다.
 
-![Waterfall](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case2/waterfall_30sec.png)
+![Waterfall](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case2/waterfall_30sec.png)
 화면에서는 최대 40초까지 락상태에 빠졌다가 동시에 종료되는 모습을 볼 수 있다. 
 
 그런데 이때 이런 패턴이 나타나는 원인을 프로파일 내용을 통해 쉽게 판단할 수 없을 때가 많다.
-![Waterfall](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case2/waterfall_5sec.png)  
+![Waterfall](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case2/waterfall_5sec.png)  
 
 위그림에서 보면 모든 트랜잭션들이 락에 영향을 받는것이 아님을 알 수 있다
 오히려 몇몇 트랜잭션만 락의 영향을 받고 나머지는 정상적으로 처리됨을 알 수 있다. 
@@ -28,7 +28,7 @@ XLog(응답 분포 차트)에서 어떤 패턴이 나타나는 것을 좋지 않
 WAS나 OS에서 혹은 외부 연계 시스템에서 40초와 관련있는 옵션들을 찾아보고 그것과
 락이 걸린 트랜잭션들과의 연관성을 검토하는 것도 좋은 분석 방법이다. 
 
-![Waterfall](https://github.com/scouter-project/scouter/blob/master/misc/xlog/case2/waterfall_20sec.png)
+![Waterfall](https://github.com/scouter-project/scouter-help/blob/master/misc/xlog/case2/waterfall_20sec.png)
 
 본사례의 그림들은 동일 데이터를 세로측 스케일만 조절하면서 (3초,20초,50초) 켑쳐한것이다. 
 어떤 상태에서 데이터를 보느냐도 중요하기 때문에 응답분포도를 분석할때는 다양한 각도에서 분석하려는 시도가 중요하다.  
