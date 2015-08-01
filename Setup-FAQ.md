@@ -62,16 +62,12 @@ Scouter는 모니터링 대상에게 계층형 이름을 부여하여 논리적�
 
 Agent가 설치된 Tomcat의 java 옵션에서 다음과 같이 설정할 수 있다. 
 ```
--Dscouter_name=MyTomcatInstName 
-또는 
--Dscouter.name=MyTomcatInstName 
+-Dobjname=MyTomcatInstName 
 ```
 혹은 scouter.config에 
 
 ```
-scouter_name=MyTomcatInstName
-또는
-scouter.name=MyTomcatInstName
+objname=MyTomcatInstName
 ```
 라고 설정할 수 있다. 위 방법중에 한가지만 사용하면 된다.
 그러면 클라이언트 화면에서 여러개의 톰켓 인스턴스를 확인할 수있다.
@@ -97,11 +93,12 @@ hostperf (https://github.com/scouter-project/scouter/releases/download/v0.2.0/ho
 ### 실행방법
 Scouter server의 주소들 지정하고 실행한다. 
 ```
-hostperf.linux64 [--host host] [--port port] [--debug] [--help]
+hostperf.linux64 [--host host] [--port port] [--debug] [--help] [--objname objname]
     --host    host : hostname or ip (127.0.0.1)
     --port    port : port (6100)
     --debug        : debug
     --help         : help
+    --objname      : set objname, defalult: hostname
 ```
 
 
