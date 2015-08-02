@@ -24,3 +24,4 @@ Execute
 3. [lock.jsp](https://github.com/scouter-project/scouter-help/blob/master/misc/test-jsp/lock.jsp)
 
 After executing the sql.jsp, you can see the result on Scouter like:
+![](https://github.com/scouter-project/scouter-help/raw/master/misc/images/test_xlog_profile.png)
