@@ -67,7 +67,7 @@ Agent가 설치된 Tomcat의 java 옵션에서 다음과 같이 설정할 수 �
 혹은 scouter.config에 
 
 ```
-objname=MyTomcatInstName
+scouter_name=MyTomcatInstName
 ```
 라고 설정할 수 있다. 위 방법중에 한가지만 사용하면 된다.
 그러면 클라이언트 화면에서 여러개의 톰켓 인스턴스를 확인할 수있다.
