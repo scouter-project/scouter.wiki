@@ -1,4 +1,4 @@
-It is no good sign to make some patterns on XLog(elapsed-time dstribution chart). The most common case is Vertical line occuring.
+It is no good sign to make some patterns on XLog(reponse scatter chart). The most common case is Vertical line occuring.
 
 The vertical line shows some transactions start in different times bue ends together. This means that these transactions hang in some resources and the hanging is ends all together. If these situation went seriously, the transaction spots make a waterfall pattern like this:
 
