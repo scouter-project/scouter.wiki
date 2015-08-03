@@ -62,7 +62,7 @@ Scouter는 모니터링 대상에게 계층형 이름을 부여하여 논리적�
 
 Agent가 설치된 Tomcat의 java 옵션에서 다음과 같이 설정할 수 있다. 
 ```
--Dobjname=MyTomcatInstName 
+-Dscouter_name=MyTomcatInstName 
 ```
 혹은 scouter.config에 
 
