@@ -1,6 +1,6 @@
 ### Getting Started
 - [Getting Started](./Getting-Started)
-- [Getting Start Profiling SQL](./Getting Start to Profile SQL)
+- [Getting Start Profiling SQL](./Getting-Start-Profile-SQL)
 - [Service Monitoring CASE#1 Log On/Off](./XLog Case 1 LOG ON OFF_en)
 - [Service Monitoring CASE#2 Understand Waterfall](./XLog Case2 Understanding Waterfalls)
 - [Service Monitoring CASE#3 Understand Horizontal Line](./XLog-Case3-Undestand-Horizontal)
