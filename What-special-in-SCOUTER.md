@@ -23,6 +23,3 @@ Sometimes it is not clear to understand the performance problem in a separate th
 At that time,  we have to think about different way. If we collect full thread stacks in many times and  analyze the stacks together, we could get an another chance to solve the performance problem.
 (coming soon)
 
-### SCOUTER count for each attribute of the service transaction.(TAG COUNTING)
-If you have difficulty when analyzing the individual services to XLOG try using the TagCount analysis.
-SCOUTER is counting numbers of values for each attribute for each of the transaction (url, ip, referer, user-agent, etc.) and the ability to compare them.
