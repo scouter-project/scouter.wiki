@@ -23,7 +23,7 @@ Close에서 delay가 발생하면 Pool의 상태를 분석해야한다
 
 이러한 문제가 clear되었다고 확신한다면 Connection 추적을 off 한다.
 ```
-   enable_dbopen=false (기본값: true)   
+   enable_connection_open=false (기본값: true)   
 ```
 톰켓의 경우에는 자동으로  Connection을 추적한다 하지만 MyBatis같은 프레임웍에서 다른 DataSource 를 사용하는 경우에는 명시적으로 설정한다.
 
@@ -52,7 +52,7 @@ public class SimpleDriverDataSource extends AbstractDriverBasedDataSource
 다시 AbstractDriverBasedDataSource을 다운받아서 확인하면 getConnection이 있는 것을 확인할 수 있다.
 아래의 옵션을 에이전트에 추가하고 재기동하면 
 ```
-hook_dbopen=org.springframework.jdbc.datasource.AbstractDriverBasedDataSource.getConnection
+hook_connection_open=org.springframework.jdbc.datasource.AbstractDriverBasedDataSource.getConnection
 ```
 프로파일에서 아래와 같은 내용을 확인 할 수 있다.
 
