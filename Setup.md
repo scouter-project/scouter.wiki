@@ -40,16 +40,16 @@ You can configure server options by Adding or modifying(if exist) `server/conf/s
 *conf/scouter.conf*
 ```
 # Agent Control and Service Port(Default : TCP 6100)
-tcp_port=6100
+net_tcp_listen_port=6100
 
 # UDP Receive Port(Default : 6100)
-dataudp_port=6100
+net_udp_listen_port=6100
 
 # DB directory(Default : ./database)
-scouter_db=./database
+db_dir=./database
 
 # Log directory(Default : ./logs)
-scouter_db=./logs
+log_dir=./logs
 ```
 For more options, refer Options page(Coming soon).
 ***
@@ -85,14 +85,14 @@ You can configure agent options by modifying `${SCOUTER_AGENT_DIR}/scouter.conf`
 *${appropriate_directory}/scouter.conf*
 ```
 # Scouter Server IP Address (Default : 127.0.0.1)
-server_addr=127.0.0.1
+net_collector_ip=127.0.0.1
 
 # Scouter Server Port (Default : 6100)
-server_udp_port=6100
-server_tcp_port=6100
+net_collector_udp_port=6100
+net_collector_tcp_port=6100
 
 # Scouter Name(Default : tomcat1)
-scouter_name=tomcat1
+obj_name=tomcat1
 ```
 For more options, refer Options page(Coming soon).
 ***
