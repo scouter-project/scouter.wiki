@@ -70,9 +70,9 @@ In this example, install all the components on a server
 ### Agent installed and running
 It downloads the agent component. 
 
-https://github.com/scouter-project/scouter/releases/download/v0.2.4/scouter.agent.tar.gz
+https://github.com/scouter-project/scouter/releases/download/v0.4.0/scouter.agent.tar.gz
 
-'c:\' If unzip the position, 'c:\scouter\agent\scouter.agent.jar' created a file named.
+'c:\' If unzip the position, 'c:\scouter\agent.java\scouter.agent.jar' created a file named.
 
 Create a start-up shell.
 C:\Tomcat7\bin\scouter.bat
@@ -80,7 +80,7 @@ C:\Tomcat7\bin\scouter.bat
 The contents of the file are as follows.
 ```
 set JAVA_HOME=c:\java7
-set JAVA_OPTS=-javaagent:c:\scouter\agent\scouter.agent.jar
+set JAVA_OPTS=-javaagent:c:\scouter\agent.java\scouter.agent.jar
 startup.bat
 ```
 If you run Tomcat, again, from the Start window, you can see the message below.
@@ -90,12 +90,12 @@ If you run Tomcat, again, from the Start window, you can see the message below.
  \___ \ / __/   \| | | | __/ _ \ '__|
   ___) | (_| (+) | |_| | ||  __/ |
  |____/ \___\___/ \__,_|\__\___|_|
- Scouter version 0.1.0 20150621
+ Scouter version 0.4.0 20151213
  Open Source S/W Performance Monitoring
 
 20150622 14:31:53 [SCOUTER] loaded by system classloader
-20150622 14:31:57 [SCOUTER] jar:file:/C:/scouter/agent/scouter.agent.jar
-20150622 14:31:57 [SCOUTER] Version 0.1.0 20150621
+20150622 14:31:57 [SCOUTER] jar:file:/C:/scouter/agent.java/scouter.agent.jar
+20150622 14:31:57 [SCOUTER] Version 0.4.0 20151213
 ```
 If you see the above message, the installation of Agent will succeed
 
@@ -103,7 +103,7 @@ If you see the above message, the installation of Agent will succeed
 ## Server Installation and running
 Install the server receives the data store. First, download the server receives from github.
 
-https://github.com/scouter-project/scouter/releases/download/v0.2.4/scouter.server.tar.gz
+https://github.com/scouter-project/scouter/releases/download/v0.4.0/scouter.server.tar.gz
 
 As the agent, 'c:\' If unzip the position "c:\scouter\server\*.*" created directories and files.
 
@@ -116,7 +116,7 @@ C:\scouter\server>java -Xmx512m -classpath ./boot.jar scouter.boot.Boot ./lib
  \___ \ / __/   \| | | | __/ _ \ '__|
   ___) | (_| (+) | |_| | ||  __/ |
  |____/ \___\___/ \__,_|\__\___|_|
- Scouter version 0.1.0 20150621
+ Scouter version 0.4.0 20151213
  Open Source S/W Performance Monitoring
 
 System JRE version : 1.7.0_67
@@ -130,9 +130,9 @@ The client is developed with Eclipse RCP. Therefore, when you download and insta
 
 Here, downloads the files for Windows 32bit
 
-https://github.com/scouter-project/scouter/releases/download/v0.2.4/scouter.client.product-win32.win32.x86.zip
+https://github.com/scouter-project/scouter/releases/download/v0.4.0/scouter.client.product-win32.win32.x86.zip
 
-The file "c: \ scouter \" After unpacking copy it to: Run the "c \ scouter \ scouter \ scouter.exe".
+The file "c: \ scouter \" After unpacking copy it to: Run the "c \ scouter \ scouter.client \ scouter.exe".
 
 Login window appears when you run. The input into the input field as follows:
 ```
