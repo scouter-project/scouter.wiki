@@ -16,5 +16,5 @@
 이때 사용하는 파라미터가 max_think_time이다 이시간 이내에 다시 트랜잭션을 발생시킨 사용자 만이
 최근 사용자가 될 수 있다.
 ```
-max_think_time=300000
+counter_recentuser_valid_ms=300000
 ```
